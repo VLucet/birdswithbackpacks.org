@@ -1,4 +1,0 @@
-include-in-header: 
-  - ../../progress-bar.html
-  
-comments: false

@@ -2,42 +2,45 @@ project:
   type: website
 
 website:
-  title: "Real World Data Science"
-  image: images/rwds-logo-150px.png
-  favicon: images/rwds-favicon.png
-  twitter-card:
-    site: "@rwdatasci"
+  title: "Birds with Backpacks"
+  image: images/bwb.png
+  favicon: images/favicon.ico
+  # TODO: add socials
+  # twitter-card:
+  #   site: "@rwdatasci"
   open-graph: true
-  site-url: https://realworlddatascience.net/
-  repo-url: https://github.com/realworlddatascience/realworlddatascience.github.io
+  site-url: https://birdswithbackpacks.org/
+  repo-url: https://github.com/VLucet/birdswithbackpacks.org
   repo-actions: [edit, issue]
   # If you are forking our repo to develop content -- whether for Real World Data Science 
   # or your own purposes -- please disable our Google Analytics tag during development.
   # If building your own site, replace our GA tag with your own GA tag before deployment.
   # This will prevent your activity being tracked and counted in our analytics dashboard.
   # Thank you!
-  google-analytics: "G-1TTWB7YTR6"
+  # TODO: add my own Google Analytics
+  # google-analytics: "G-1TTWB7YTR6"
   navbar:
     toggle-position: right
     background: "#f0eeeb"
-    logo: images/rwds-logo-150px.png
-    logo-alt: "Real World Data Science brand"
+    logo: images/bwb.png
+    logo-alt: "Birds with Backpacks brand"
     title: false
     collapse-below: lg
     right:
-      - the-pulse/index.qmd
       - applied-insights/index.qmd
-      - foundation-frontiers/index.qmd
-      - people-paths/index.qmd
-      - text: "About RWDS"
+      - text: "About BwB"
         menu: 
-        - text: "Who we are"
+        # TODO: fix the content of these pages
+        - text: "Val. Lucet"
           href: about-rwds.qmd
-        - text: "How to contribute"
+        - text: "Research"
           href: contributor-docs/call-for-contributions.qmd
-        - text: "Code of conduct"
+        - text: "Software"
           href: CODE_OF_CONDUCT.md
-        - text: "Contact us"
+        # TODO: fix conent
+        # - text: "Teaching"
+        #   href: Teaching.md
+        - text: "Contact"
           href: contact.qmd
   sidebar: 
     - title: "About us"
@@ -82,7 +85,7 @@ website:
   back-to-top-navigation: false
 
   page-footer:
-    background: "#000000"
+    background: "#094c72"
     left: |
       [Copyright &copy; 2025 Royal Statistical Society](/LICENCE.md)
     center:

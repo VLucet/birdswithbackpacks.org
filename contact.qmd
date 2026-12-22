@@ -7,14 +7,4 @@ title-block-banner: true
 ---
 ## Editorial
 
-- **Email:** [rwds@rss.org.uk](mailto:rwds@rss.org.uk)
-
-- **GitHub:** [@realworlddatascience](https://github.com/realworlddatascience))
-
-- **LinkedIn:** [RSS Real World Data Science](https://www.linkedin.com/showcase/rss-real-world-data-science)
-
-- **X:** [@rwdatasci](https://twitter.com/rwdatasci)
-
-## Advertising and commercial
-
-- **Email:** [advertising@rss.org.uk](mailto:advertising@rss.org.uk)
+- **Email:** [val@birdswithbackpacks.org](mailto:val@birdswithbackpacks.org)

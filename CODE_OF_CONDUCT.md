@@ -7,7 +7,7 @@ title-block-banner: true
 ---
 ## Our pledge
 
-We as members, contributors, and leaders of Real World Data Science (RWDS) pledge to make 
+We as members, contributors, and leaders of Birds with Backpacks (BwB) pledge to make 
 participation in our community a harassment-free experience for everyone, regardless of age, body
 size, visible or invisible disability, ethnicity, sex characteristics, gender
 identity and expression, level of experience, education, socio-economic status,
@@ -55,15 +55,15 @@ decisions when appropriate.
 
 ## Scope
 
-This Code of Conduct applies within all community spaces (encompassing this site, our GitHub repository, our social media channels, and any RWDS-organised online and offline events). It also applies when an individual is officially representing the community in public spaces. Examples of representing our community include using an official e-mail address, posting via an official social media account, or acting as an appointed representative at an online or offline event.
+This Code of Conduct applies within all community spaces (encompassing this site, our GitHub repository, our social media channels, and any BwB-organised online and offline events). It also applies when an individual is officially representing the community in public spaces. Examples of representing our community include using an official e-mail address, posting via an official social media account, or acting as an appointed representative at an online or offline event.
 
-Note that unless prior permission is agreed in writing with the editor of RWDS, only the editor and editorial board of RWDS may officially represent the community. Comment to the media must only be given by appointed representatives and must be approved by the RSS press office. 
+Note that unless prior permission is agreed in writing with the editor of BwB, only the editor and editorial board of BwB may officially represent the community. Comment to the media must only be given by appointed representatives and must be approved by the RSS press office. 
 
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
 reported to the community leaders responsible for enforcement at
-[rwds@rss.org.uk](mailto:rwds@rss.org.uk).
+[val@birdswithbackpacks.org](mailto:val@birdswithbackpacks.org).
 All complaints will be reviewed and investigated promptly and fairly.
 
 All community leaders are obligated to respect the privacy and security of the
@@ -119,7 +119,7 @@ community.
 
 This Code of Conduct is adapted from the [Contributor Covenant][homepage],
 version 2.1, available at
-[https://www.contributor-covenant.org/version/2/1/code_of_conduct.html][v2.1].
+[https://www.contributor-covenant.org/version/2/1/code_of_conduct.html][v2.1], and from the [Real World Data Science](https://realworlddatascience.net/) code of conduct.
 
 Community Impact Guidelines were inspired by
 [Mozilla's code of conduct enforcement ladder][Mozilla CoC].
