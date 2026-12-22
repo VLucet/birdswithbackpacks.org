@@ -28,11 +28,11 @@ website:
     collapse-below: lg
     right:
       - applied-insights/index.qmd
-      - text: "About BwB"
+      - text: "About"
         menu: 
         # TODO: fix the content of these pages
-        - text: "Val. Lucet"
-          href: about-rwds.qmd
+        - text: "BwB"
+          href: about-bwb.qmd
         - text: "Research"
           href: contributor-docs/call-for-contributions.qmd
         - text: "Software"
@@ -45,9 +45,8 @@ website:
   sidebar: 
     - title: "About us"
       contents:
-        - about-rwds.qmd
-        - the-pulse/editors-blog/posts/2022/10/18/meet-the-team.qmd
-        - rwds-partners.qmd
+        - about-bwb.qmd
+        - bwb-partners.qmd
         - contact.qmd
         - ts-and-cs.qmd
         - CODE_OF_CONDUCT.md

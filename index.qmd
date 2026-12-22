@@ -98,9 +98,8 @@ Welcome to **Real World Data Science**, a new project from the [Royal Statistica
 :::
 ::: {.g-col-12 .g-col-md-2}
 ### About us
-[Our aims](about-rwds.qmd)\
-[Our team](/the-pulse/editors-blog/posts/2022/10/18/meet-the-team.qmd)\
-[Partners and funders](rwds-partners.qmd)\
+[Our aims](about-bwb.qmd)\
+[Partners and funders](bwb-partners.qmd)\
 [Contact us](contact.qmd)
 :::
 ::: {.g-col-12 .g-col-md-2}
