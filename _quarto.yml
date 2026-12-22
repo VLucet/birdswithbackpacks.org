@@ -27,7 +27,7 @@ website:
     title: false
     collapse-below: lg
     right:
-      - applied-insights/index.qmd
+      - blog/index.qmd
       - text: "About"
         menu: 
         # TODO: fix the content of these pages
@@ -86,23 +86,18 @@ website:
   page-footer:
     background: "#094c72"
     left: |
-      [Copyright &copy; 2025 Royal Statistical Society](/LICENCE.md)
+      [Copyright &copy; 2027 Birds with Backpacks - Val. Lucet](/LICENCE.md)
     center:
-      - href: https://github.com/realworlddatascience
+      - href: https://github.com/vlucet/birdswithbackpacks.org
         icon: github
         aria-label: GitHub
-      - href: https://zenodo.org/communities/realworlddatascience
-        text: "{{< ai zenodo size=2xl >}}"
-        aria-label: RWDS Zenodo community
-      - href: https://www.linkedin.com/showcase/rss-real-world-data-science
+      # - href: https://zenodo.org/communities/????
+      #   text: "{{< ai zenodo size=2xl >}}"
+      #   aria-label: RWDS Zenodo community
+      - href: www.linkedin.com/in/valentin-lucet
         icon: linkedin
         aria-label: LinkedIn
-      - href: https://twitter.com/rwdatasci
-        icon: twitter-x
-        aria-label: Twitter/X
-      - href: https://fosstodon.org/@rwdatasci
-        icon: mastodon
-        aria-label: Mastodon
+      # TODO: add Bsky
       - href: feeds.html
         icon: rss
         aria-label: RWDS rss

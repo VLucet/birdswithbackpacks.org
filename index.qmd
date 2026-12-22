@@ -12,25 +12,8 @@ image: images/bwb.png
 listing:
   - id: latest-content
     contents: 
-    - /applied-insights
+    - /blog
     - "!index.qmd"
-    - "!editors-relaunch.qmd"
-    sort: "date desc"
-    type: grid
-    categories: false
-    sort-ui: false
-    filter-ui: false
-    max-items: 3
-    feed: false
-
-  - id: applied-insights
-    contents: 
-    - /applied-insights
-    - "!index.qmd"
-    - "!what-is-CDE-2.qmd"
-    - "!policy-problem.qmd"
-    - "!use-case-2.qmd"
-  
     sort: "date desc"
     type: grid
     categories: false
@@ -58,19 +41,6 @@ Welcome to **Real World Data Science**, a new project from the [Royal Statistica
 </a>
 
 ::: {#latest-content}
-:::
-
-:::
-:::
-
-::: {.content-container}
-::: {.listing-block}
-<a href="applied-insights/index.qmd">
-
-## Applied Insights
-</a> 
-
-::: {#applied-insights}
 :::
 
 :::

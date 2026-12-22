@@ -1,0 +1,20 @@
+---
+pagetitle: BwB blog
+title: BwB blog
+subtitle: TBD
+search: false
+repo-actions: false
+listing:
+  contents: 
+  - posts
+  - "!index.qmd"
+  sort: "date desc"
+  type: grid
+  categories: true 
+  sort-ui: false
+  filter-ui: false
+  page-size: 30
+  feed: true
+---
+
+The blog.

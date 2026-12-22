@@ -8,7 +8,7 @@ search: false
 page-layout: article  
 listing:
   contents: 
-  - /applied-insights
+  - /blog
   - "!index.qmd"
   sort: "date desc"
   type: grid
