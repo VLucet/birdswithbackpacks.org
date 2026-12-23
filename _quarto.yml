@@ -93,22 +93,22 @@ website:
         aria-label: GitHub
       # - href: https://zenodo.org/communities/????
       #   text: "{{< ai zenodo size=2xl >}}"
-      #   aria-label: RWDS Zenodo community
+      #   aria-label: BwB Zenodo community
       - href: www.linkedin.com/in/valentin-lucet
         icon: linkedin
         aria-label: LinkedIn
       # TODO: add Bsky
       - href: feeds.html
         icon: rss
-        aria-label: RWDS rss
+        aria-label: BwB rss
 
     right: |
       [Terms & Conditions](/ts-and-cs.qmd)
 
 format:
   html:
-    theme: [lux, rwds.scss]
-    css: rwds.css
+    theme: [lux, bwb.scss]
+    css: bwb.css
     toc: true
     grid:
       sidebar-width: 0px

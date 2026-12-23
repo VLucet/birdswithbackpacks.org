@@ -13,36 +13,75 @@ listing:
   - id: latest-content
     contents: 
     - /blog
-    - "!index.qmd"
+    - "!/blog/index.qmd"
     sort: "date desc"
     type: grid
+    grid-columns: 3
+    fields: [image, date, title, categories, description]
+    date-format: "MMMM D, YYYY"
+    max-description-length: 160
     categories: false
     sort-ui: false
     filter-ui: false
     max-items: 3
+    page-size: 3
     feed: false
 toc: false
 ---
 
-<!-- Top welcome message -->
-::: {.header-text} 
-::: {.content-container}
-::: {.header-block}
-Welcome to **Real World Data Science**, a new project from the [Royal Statistical Society](https://rss.org.uk/), in partnership with the [American Statistical Association](https://www.amstat.org/). We bridge the gap between rigorous analysis and real time relevance, meeting the pace and complexity of today's data driven world with the RSS's trademark steadying presence.
+<!-- Hero -->
+::: {.bwb-hero}
+::: {.bwb-wrap}
+::: {.bwb-hero-grid}
+
+::: {.bwb-hero-text}
+<!-- Replace with brand.tagline -->
+
+# Birds are on the move. What shapes their journeys?
+
+Welcome to **Birds With Backpacks**, a blog about the cool and intriguing research that looks into how birds move and behave
+:::
+
+::: {.bwb-bubble}
+![](images/main_mod.jpg){fig-alt="A Hermit Thrush wearing a tiny cellular tracking tag"}
+:::
+
 :::
 :::
 :::
 
-::: {.content-container}
-::: {.listing-block}
-<a href="latest-content.qmd">
+<!-- Latest posts -->
+::: {.bwb-section}
+::: {.bwb-wrap}
 
-## Latest content 
-</a>
+::: {.bwb-section-head}
+::: {.bwb-section-title}
+## Latest from the BwB Blog
+
+Recent field updates, tracking stories, and movement ecology notes.
+:::
+
+[View all posts →](/blog/index.qmd){.bwb-view-all}
+:::
 
 ::: {#latest-content}
 :::
 
+:::
+:::
+
+<!-- Author intro -->
+::: {.bwb-author}
+::: {.bwb-wrap}
+::: {.bwb-author-row}
+
+![](images/avatar.jpg){fig-alt="Portrait of Val. Lucet"}
+
+::: {.bwb-author-text}
+Thanks for stopping by Birds with Backpacks! I'm **Val**, a PhD student at [Concordia University](https://www.concordia.ca/){target="_blank" rel="noopener noreferrer"} in the [Pedersen Movement and Spatial Dynamics lab](https://www.pedersenfisherieslab.com){target="_blank" rel="noopener noreferrer"}, where I study the **movement ecology and behavior of songbirds migrating through urban areas**. Learn more about my research in the [about section](about/).
+:::
+
+:::
 :::
 :::
 
@@ -53,8 +92,8 @@ Welcome to **Real World Data Science**, a new project from the [Royal Statistica
 
 
 ::: {.g-col-12 .g-col-md-2}
-### Our partners
-[![](images/birdstrees.png){fig-align="left" width="80%"}](https://www.thebirdsthetrees.com)
+### Partners
+[![](images/birdstrees.png){fig-align="left" width="70%"}](https://www.thebirdsthetrees.com)
 :::
 ::: {.g-col-12 .g-col-md-2}
 ### 
