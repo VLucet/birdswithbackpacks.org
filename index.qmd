@@ -53,11 +53,11 @@ Welcome to **Real World Data Science**, a new project from the [Royal Statistica
 
 
 ::: {.g-col-12 .g-col-md-2}
-### Published by
-[![](images/rss-footer-new.png){fig-align="left"}](https://rss.org.uk/)
+### Our partners
+[![](images/birdstrees.png){fig-align="left" width="80%"}](https://www.thebirdsthetrees.com)
 :::
 ::: {.g-col-12 .g-col-md-2}
-### Our partners
+### 
 [![](images/asa-footer-new.png){fig-align="left"}](https://www.amstat.org/)
 :::
 ::: {.g-col-12 .g-col-md-2}
@@ -67,16 +67,16 @@ Welcome to **Real World Data Science**, a new project from the [Royal Statistica
 ::: {.g-col-12 .g-col-md-2}
 :::
 ::: {.g-col-12 .g-col-md-2}
-### About us
+### About BwB
 [Our aims](about-bwb.qmd)\
 [Partners and funders](bwb-partners.qmd)\
-[Contact us](contact.qmd)
+[Contact](contact.qmd)
 :::
 ::: {.g-col-12 .g-col-md-2}
-### Contribute
+<!-- ### Contribute
 [Call for contributions](/contributor-docs/call-for-contributions.qmd)\
 [Contributor guidelines](/contributor-docs/contributor-guidelines.qmd)\
-[Style guide](/contributor-docs/style-guide.qmd)
+[Style guide](/contributor-docs/style-guide.qmd) -->
 :::
 
 
