@@ -97,21 +97,22 @@ Thanks for stopping by Birds with Backpacks! I'm **Val**, a PhD student at [Conc
 :::
 ::: {.g-col-12 .g-col-md-2}
 ### 
-[![](images/asa-footer-new.png){fig-align="left"}](https://www.amstat.org/)
+<!-- [![](images/asa-footer-new.png){fig-align="left"}](https://www.amstat.org/) -->
 :::
 ::: {.g-col-12 .g-col-md-2}
-### With support from 
-[![](images/ati-footer-new.png){fig-align="left"}](https://www.turing.ac.uk/)
+<!-- ### With support from  -->
+<!-- [![](images/ati-footer-new.png){fig-align="left"}](https://www.turing.ac.uk/) -->
 :::
 ::: {.g-col-12 .g-col-md-2}
+:::
+::: {.g-col-12 .g-col-md-2}
+
 :::
 ::: {.g-col-12 .g-col-md-2}
 ### About BwB
 [Our aims](about-bwb.qmd)\
 [Partners and funders](bwb-partners.qmd)\
 [Contact](contact.qmd)
-:::
-::: {.g-col-12 .g-col-md-2}
 <!-- ### Contribute
 [Call for contributions](/contributor-docs/call-for-contributions.qmd)\
 [Contributor guidelines](/contributor-docs/contributor-guidelines.qmd)\

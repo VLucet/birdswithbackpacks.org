@@ -30,16 +30,14 @@ website:
       - blog/index.qmd
       - text: "About"
         menu: 
-        # TODO: fix the content of these pages
-        - text: "BwB"
-          href: about-bwb.qmd
+        - text: "Val. Lucet"
+          href: about/val.qmd
         - text: "Research"
-          href: contributor-docs/call-for-contributions.qmd
+          href: about/research.qmd
         - text: "Software"
-          href: CODE_OF_CONDUCT.md
-        # TODO: fix conent
-        # - text: "Teaching"
-        #   href: Teaching.md
+          href: about/software.qmd
+        - text: "Teaching"
+          href: about/teaching.qmd
         - text: "Contact"
           href: contact.qmd
   sidebar: 
