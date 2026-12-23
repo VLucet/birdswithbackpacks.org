@@ -2,7 +2,7 @@
 title: "Welcome to the BwB Blog"
 description: "Why miniaturized tracking tags are changing how we study songbirds migrating through cities."
 author: "Val. Lucet"
-date: 2026-02-01
+date: 2026-12-23
 date-format: long
 categories: [PhD]
 image: images/thumb.jpg
