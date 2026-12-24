@@ -1071,3 +1071,12 @@ pre code:not(.sourceCode) {
 .bwb-footer-logo { background: white; padding: .5rem; border-radius: .5rem; max-width: 11rem; }
 .nav-footer, .nav-footer a, .nav-footer p, .nav-footer .toc-actions a, .nav-footer .toc-actions .bi:before { color: #ffffff; }
 .nav-footer a:hover, .nav-footer .toc-actions a:hover { color: #ffffff; text-decoration: underline; }
+
+/* Section dividers: same line as under the header */
+.bwb-section, .bwb-author { border-top: 1px solid black; }
+
+/* Outline around blog cards */
+.quarto-grid-item.card,
+.quarto-grid-item.card.borderless { border: 1px solid black !important; overflow: hidden; }
+.quarto-grid-item div.card-body.post-contents { padding: 0.75rem 1rem; }
+.quarto-grid-item .card-attribution { padding: 0 1rem 0.75rem; }

@@ -1,0 +1,14 @@
+---
+title: "From Montreal (Quebec) to Montreat (North Carolina)"
+description: "During Fall 2026, we tagged 17 thrushes in Montreal as part of a ilot project for my PhD. What did we learn from them?"
+author: "Val. Lucet"
+date: 2026-12-23
+date-format: long
+categories: [PhD, Hermit Thrush, Swainson's Thrush, CTT Blubird]
+image: images/thumb.jpg
+image-alt: "Hermit Thrush fitted with a miniaturized CTT tracking tag"
+aliases:
+  - /blog/pilot-project-report/index.html
+---
+
+### Test
