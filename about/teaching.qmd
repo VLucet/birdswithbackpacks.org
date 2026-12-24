@@ -1,0 +1,70 @@
+---
+title: "Teaching Resources"
+description: "Workshops and teaching resources."
+toc: false
+sidebar: false
+page-layout: article
+title-block-banner: true
+aliases:
+  - /teaching/index.html
+---
+
+## Workshops
+
+I teach a diverse set of workshops at the graduate student level. All resources are open and accessible, and I am always looking for opportunities to teach new audiences. I have taught labs, departmental cohorts and conference attendees.
+
+::: {.bwb-workshop}
+::: {}
+### [R Package Development for Research: an Introduction](https://github.com/VLucet/R_pkg_dev_for_research_CSEE_2021)
+
+**Level:** Advanced · **Length:** ~ 3 hours (material)
+
+Workshop on R package development, prepared for the CSEE 2021 meeting.
+:::
+
+![](https://www.r-project.org/logo/Rlogo.svg){.bwb-workshop-logo fig-alt=""}
+:::
+
+::: {.bwb-workshop}
+::: {}
+### [Git And Github With R and Rstudio](https://github.com/VLucet/git-and-github-with-r-workshop)
+
+**Level:** Beginner · **Length:** 1 hour (preparation) + 3 hours (material)
+
+A workshop geared toward R users, made by collating different open source material and aimed at teaching the basics of version control, with both the `git` command and Rstudio as a git interface.
+:::
+
+![](https://git-scm.com/images/logos/downloads/Git-Logo-2Color.svg){.bwb-workshop-logo fig-alt=""}
+:::
+
+::: {.bwb-workshop}
+::: {}
+### [A Very Short Introduction to Compute Canada Resources](https://github.com/VLucet/ComputeCanada-short-intro)
+
+**Level:** Beginner · **Length:** ~ 1 hour (material)
+
+First steps on the clusters with an example batch and R scripts.
+:::
+
+![](https://klust.github.io/easybuild-tutorial/img/computecanada.png){.bwb-workshop-logo fig-alt=""}
+:::
+
+::: {.bwb-workshop}
+::: {}
+### [SQL for Ecologists with R and Tidyverse Equivalent](https://github.com/VLucet/sql-workshop-for-ecologists)
+
+**Level:** Beginner · **Length:** 15 min (preparation) + 3 hours (material)
+
+A workshop adapting the [software carpentry SQL workshop for ecologists](https://datacarpentry.org/sql-ecology-lesson/) into slides, and translating the SQL code into both base R and tidyverse code.
+:::
+
+![](https://www.sqlite.org/images/sqlite370_banner.gif){.bwb-workshop-logo fig-alt=""}
+:::
+
+::: {.bwb-cta}
+## Hire me to teach your grad students!
+
+Get in touch to book a workshop for your lab, department or conference.
+
+[Contact](/contact.qmd){.btn .btn-primary}
+:::

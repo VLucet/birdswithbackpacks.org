@@ -1,9 +1,22 @@
 ---
-title: "Contact"
+title: "Contact Me"
+description: "Get in touch about bird migration research, workshops or collaborations."
+toc: false
 sidebar: false
 page-layout: article
-toc: false
 title-block-banner: true
+aliases:
+  - /contact/index.html
 ---
 
-- **Email:** [val@birdswithbackpacks.org](mailto:val@birdswithbackpacks.org)
+## Email me
+
+The best way to reach me is by email, and I'll get back to you ASAP.
+
+[val@birdswithbackpacks.org](mailto:val@birdswithbackpacks.org)
+
+## Concordia Movement & Spatial Dynamics Lab
+
+[Concordia University\
+Department of Biology\
+Montreal, QC H4B 1R6](https://maps.app.goo.gl/AaMbDn95nQY6NmLz5){target="_blank" rel="noopener noreferrer"}

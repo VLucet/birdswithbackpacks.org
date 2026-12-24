@@ -1,0 +1,70 @@
+---
+title: "Research"
+description: "Summary of my current and past research efforts."
+toc: false
+sidebar: false
+page-layout: article
+title-block-banner: true
+aliases:
+  - /research/index.html
+---
+
+## PhD thesis (2026–present)
+
+::: {.grid .bwb-block}
+
+::: {.g-col-12 .g-col-lg-6}
+![(Rosenberg et al. 2019)](/images/research/decline.jpg){.bwb-framed fig-alt="Figure from Rosenberg et al. 2019 showing sharp decline of bird species."}
+:::
+
+::: {.g-col-12 .g-col-lg-6}
+### Bird populations are declining at an unprecedented rate in North America
+
+- Birds face **compounding threats** from pesticides, climate change and human-induced habitat loss and urbanization
+- **Migratory** songbirds are among the most affected
+- Significant mortality happens during **migration in urban areas**
+
+[Read More (Cornell Lab)](https://www.allaboutbirds.org/news/vanishing-1-in-4-birds-gone/){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+:::
+
+:::
+
+::: {.grid .bwb-block}
+
+::: {.g-col-12 .g-col-lg-6 .bwb-flip}
+![Bird's eye view of light pollution in Toronto](/images/research/toronto-night.jpg){.bwb-framed fig-alt="An image of Toronto at night seen from above"}
+:::
+
+::: {.g-col-12 .g-col-lg-6}
+### Cities have nuanced and significant effects on migration
+
+- Bird habitat in cities (parks, backyards, etc) is known to be **important stopover sites** for migrating birds
+- The artificial light cities emit at night **affects bird behavior** and is a strong predictor of stopover
+- We need to understand **how birds move through cities** to inform conservation
+:::
+
+:::
+
+::: {.grid .bwb-block}
+
+::: {.g-col-12 .g-col-lg-6}
+![Track from a bird fitted with a cellular tag](/images/research/main-track.png){.bwb-framed fig-alt="Track of a single bird in migration"}
+:::
+
+::: {.g-col-12 .g-col-lg-6}
+### To make better conservation decisions, we need higher resolution data and models
+
+- **Miniaturized tracking technology** now allows us to collect movement data **at finer scales**
+- Community science data offer **large coverage at the cost of high bias**
+- These new data sources and technology pose **statistical modeling challenges** while opening **new possibilities for research**
+:::
+
+:::
+
+## Previous research work
+
+Earlier research projects, graduate work, and collaborations leading into my current PhD.
+
+::: {.bwb-placeholder}
+Details on earlier projects and graduate research will be added here soon.
+:::
