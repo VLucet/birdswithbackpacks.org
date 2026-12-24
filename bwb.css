@@ -1080,3 +1080,10 @@ pre code:not(.sourceCode) {
 .quarto-grid-item.card.borderless { border: 1px solid black !important; overflow: hidden; }
 .quarto-grid-item div.card-body.post-contents { padding: 0.75rem 1rem; }
 .quarto-grid-item .card-attribution { padding: 0 1rem 0.75rem; }
+
+/* Hide the title area on pages without a visible title */
+#title-block-header:empty { border: 0; margin: 0 0 2.5rem; }
+
+/* Space between the portrait and the text on the home page */
+.bwb-author-row { gap: 2rem; }
+@media (min-width: 640px) { .bwb-author-row { gap: 3.5rem; } }

@@ -1,10 +1,12 @@
 ---
-title: "Software"
-description: "R packages I've written and maintained, or contributed to."
+pagetitle: "Software"
+description-meta: "R packages I've written and maintained, or contributed to."
+open-graph: 
+  description: "R packages I've written and maintained, or contributed to."
 toc: false
 sidebar: false
 page-layout: article
-title-block-banner: true
+title-block-banner: false
 aliases:
   - /software/index.html
 ---

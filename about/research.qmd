@@ -1,10 +1,12 @@
 ---
-title: "Research"
-description: "Summary of my current and past research efforts."
+pagetitle: "Research"
+description-meta: "Summary of my current and past research efforts."
+open-graph: 
+  description: "Summary of my current and past research efforts."
 toc: false
 sidebar: false
 page-layout: article
-title-block-banner: true
+title-block-banner: false
 aliases:
   - /research/index.html
 ---

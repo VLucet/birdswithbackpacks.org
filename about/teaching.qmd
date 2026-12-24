@@ -1,10 +1,12 @@
 ---
-title: "Teaching Resources"
-description: "Workshops and teaching resources."
+pagetitle: "Teaching Resources"
+description-meta: "Workshops and teaching resources."
+open-graph: 
+  description: "Workshops and teaching resources."
 toc: false
 sidebar: false
 page-layout: article
-title-block-banner: true
+title-block-banner: false
 aliases:
   - /teaching/index.html
 ---

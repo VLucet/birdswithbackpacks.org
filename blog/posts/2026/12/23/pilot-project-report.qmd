@@ -1,6 +1,6 @@
 ---
 title: "From Montreal (Quebec) to Montreat (North Carolina)"
-description: "During Fall 2026, we tagged 17 thrushes in Montreal as part of a ilot project for my PhD. What did we learn from them?"
+description: "During Fall 2026, we tagged 17 thrushes in Montreal as part of a pilot project for my PhD. What did we learn from them?"
 author: "Val. Lucet"
 date: 2026-12-23
 date-format: long
@@ -11,4 +11,4 @@ aliases:
   - /blog/pilot-project-report/index.html
 ---
 
-### Test
+To be finished.

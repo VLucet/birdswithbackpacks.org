@@ -1,6 +1,8 @@
 ---
-title: "About"
-description: "I'm Val an ecologist, ornithologist and research software developer studying bird migration through urban areas at Concordia University."
+pagetitle: "About"
+description-meta: "I'm Val: an ecologist, ornithologist and research software developer studying bird migration through urban areas at Concordia University."
+open-graph: 
+  description: "I'm Val: an ecologist, ornithologist and research software developer studying bird migration through urban areas at Concordia University."
 toc: false
 sidebar: false
 page-layout: article
@@ -18,7 +20,7 @@ aliases:
 ::: {.g-col-12 .g-col-md-7}
 [Val. Lucet, M.Sc.]{.bwb-kicker}
 
-## Ecologist & research software developer {.unnumbered}
+## Ecologist & Ornithologist {.unnumbered}
 
 As an ecologist and ornithologist, I am interested in bird movement through changing environments and in how anthropogenic forces shape avian populations.
 
