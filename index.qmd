@@ -37,11 +37,11 @@ toc: false
 ::: {.bwb-hero-text}
 # Birds are on the move. What is shaping their journeys?
 
-Welcome to **Birds With Backpacks**, a blog about the cool and intriguing research that looks into how birds move, where they go, how they behave, and ultimately, how to better protect them in a fast-changing world.
+Welcome to **Birds With Backpacks**, a blog about the research that looks into how birds move, where they go, how they behave, and ultimately, how to better protect them in a fast-changing world.
 :::
 
-::: {.bwb-bubble}
-![](images/main_mod.jpg){fig-alt="A Hermit Thrush wearing a tiny cellular tracking tag"}
+::: {.bwb-collage}
+![](images/telemetry-collage.jpg){.bwb-framed fig-alt="Collage of bird telemetry fieldwork: a Yellow Warbler held beside a tracking tag, a warbler with a tag on its back, a close-up of a tag and harness, researchers examining a warbler at a field table, a flycatcher's wing being measured, and a thrush wearing a tag"}
 :::
 
 :::
