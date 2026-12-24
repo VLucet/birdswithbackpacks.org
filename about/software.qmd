@@ -1,0 +1,98 @@
+---
+title: "Software"
+description: "R packages I've written and maintained, or contributed to."
+toc: false
+sidebar: false
+page-layout: article
+title-block-banner: true
+aliases:
+  - /software/index.html
+---
+
+## R Packages
+
+I have developed and/or contributed to the following R packages.
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-lg-6 .bwb-card}
+![](/images/software/rgovcan.png){.bwb-logo fig-alt=""}
+
+::: {}
+### rgovcan
+
+[Creator, Maintainer]{.bwb-kicker}
+
+Easy access to the Canadian Open Government Portal.
+
+[Active]{.bwb-pill} [GPL-3]{.bwb-pill}
+
+[GitHub](https://github.com/vlucet/rgovcan) · [Docs](https://vlucet.github.io/rgovcan/) · [Test coverage](https://codecov.io/gh/vlucet/rgovcan)
+:::
+:::
+
+::: {.g-col-12 .g-col-lg-6 .bwb-card}
+![](/images/software/rgeobon.png){.bwb-logo fig-alt=""}
+
+::: {}
+### rgeobon
+
+[Creator, Maintainer]{.bwb-kicker}
+
+The R interface to GEOBON's EBV open data portal API.
+
+[Work in progress]{.bwb-pill} [MIT]{.bwb-pill}
+
+[GitHub](https://github.com/vlucet/rgeobon) · [Docs](https://vlucet.github.io/rgeobon/) · [Test coverage](https://codecov.io/gh/vlucet/rgeobon)
+:::
+:::
+
+::: {.g-col-12 .g-col-lg-6 .bwb-card}
+![](/images/software/sspm.png){.bwb-logo fig-alt=""}
+
+::: {}
+### sspm
+
+[Author, Maintainer]{.bwb-kicker}
+
+GAM-based Spatial Surplus Production Models.
+
+[Work in progress]{.bwb-pill} [MIT]{.bwb-pill}
+
+[GitHub](https://github.com/pedersen-fisheries-lab/sspm) · [Docs](https://pedersen-fisheries-lab.github.io/sspm/) · [Test coverage](https://codecov.io/gh/pedersen-fisheries-lab/sspm)
+:::
+:::
+
+::: {.g-col-12 .g-col-lg-6 .bwb-card}
+![](/images/software/rgrassdoc.png){.bwb-logo fig-alt=""}
+
+::: {}
+### rgrassdoc
+
+[Creator, Maintainer]{.bwb-kicker}
+
+Consult the GRASS GIS documentation in the RStudio Viewer pane or in your browser.
+
+[Active]{.bwb-pill} [GPL-3]{.bwb-pill}
+
+[GitHub](https://github.com/vlucet/rgrassdoc) · [Docs](https://vlucet.github.io/rgrassdoc/) · [Test coverage](https://codecov.io/gh/vlucet/rgrassdoc)
+:::
+:::
+
+::: {.g-col-12 .g-col-lg-6 .bwb-card}
+![](/images/software/rsyncrosim.png){.bwb-logo fig-alt=""}
+
+::: {}
+### rsyncrosim
+
+[Author]{.bwb-kicker}
+
+The R interface to SyncroSim.
+
+[Active]{.bwb-pill} [MIT]{.bwb-pill}
+
+[GitHub](https://github.com/syncrosim/rsyncrosim) · [Docs](https://syncrosim.github.io/rsyncrosim/)
+:::
+:::
+
+:::

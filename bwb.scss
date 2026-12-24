@@ -1,9 +1,17 @@
 /*-- scss:defaults --*/
-@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap');
+$web-font-path: "https://fonts.googleapis.com/css2?family=Commissioner:wght@300..800&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap";
+$font-family-sans-serif: "Commissioner", system-ui, sans-serif;
+$headings-font-family: "Libre Baskerville", Georgia, serif;
+$headings-font-weight: 400;
+$primary: #094c72;
+$body-bg: #ffffff;
+$body-color: #000000;
+$link-color: #094c72;
 
-#quarto-content {
-  background-color: #f0eeeb;
-  font-family: 'Libre Baskerville', sans-serif !important;
-  font-family: 'Oswald', sans-serif;
-  color: black;
+/*-- scss:rules --*/
+h1, h2, h3, h4, h5, h6, .navbar-brand, .quarto-title-banner .title {
+  font-family: $headings-font-family !important;
+  font-weight: 400 !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
 }

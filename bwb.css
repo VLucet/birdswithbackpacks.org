@@ -3,7 +3,7 @@
 .navbar {
   padding-top: 0;
   padding-bottom: 0;
-  font-family: 'Libre Baskerville';
+  font-family: 'Commissioner', sans-serif;
   font-size: 1em;
 }
 
@@ -32,7 +32,7 @@
 }
 
 .navbar-logo {
-  max-height: 150px;
+  max-height: 90px;
   width: auto;
   align-items: baseline;
 }
@@ -47,13 +47,13 @@
 
 .navbar-nav .nav-link {
   color: black;
-  font-weight: 800;
+  font-weight: 600;
   text-transform: none;
 }
 
 .navbar-nav .nav-link:hover {
   color: #094c72;
-  font-weight: 800;
+  font-weight: 600;
 }
 
 @media (max-width: 991px) {
@@ -68,7 +68,7 @@
 }
 
 .nav-item {
-  margin-top: 5rem; 
+  margin-top: 2rem; 
 }
 
 @media (max-width: 1200px) {
@@ -85,7 +85,7 @@
 }
 
 .aa-DetachedSearchButton {
-  margin-top: 5rem;
+  margin-top: 2rem;
 }
 
 @media (max-width: 991px) {
@@ -118,7 +118,7 @@
   margin-top: -1px;
   margin-bottom: 1.8em;
   border-bottom: 1px solid black;
-  background-color: #f0eeeb;
+  background-color: #ffffff;
 }
 
 .quarto-title-banner {
@@ -166,7 +166,7 @@
 
 .quarto-title .quarto-categories .quarto-category {
   padding: 0.25em 0.75em;
-  font-family: 'Libre Baskerville';
+  font-family: 'Commissioner', sans-serif;
   font-size: .9em;
   font-weight: 400;
   color: #094c72;
@@ -181,7 +181,7 @@
 }
 
 #title-block-header.quarto-title-block.default .quarto-title-meta-heading {
-  font-family: 'Libre Baskerville';
+  font-family: 'Commissioner', sans-serif;
   text-transform: uppercase;
   margin-top: 1em;
   font-size: 0.9em;
@@ -190,7 +190,7 @@
 }
 
 #title-block-header.quarto-title-block.default .quarto-title-meta-contents {
-  font-family: 'Libre Baskerville';
+  font-family: 'Commissioner', sans-serif;
   text-transform: uppercase;
   font-weight: 300;
   opacity: 0.8;
@@ -201,11 +201,11 @@
 
 body.nav-fixed {
   padding-top: auto;
-  background-color: #f0eeeb;
+  background-color: #ffffff;
 }
 
 #quarto-content {
-  background-color: #f0eeeb;
+  background-color: #ffffff;
 }
 
 #quarto-content>* {
@@ -251,7 +251,7 @@ div.csl-entry {
 
 #quarto-appendix.default {
   border-top: none;
-  background-color: #f0eeeb;
+  background-color: #ffffff;
   padding-top: 0;
   margin-top: 2.5em;
 }
@@ -284,7 +284,7 @@ div.csl-entry {
 }
 
 .article-btn p {
-  font-family: 'Libre Baskerville';
+  font-family: 'Commissioner', sans-serif;
   font-size: 1.3em;
   letter-spacing: 1px;
   text-transform: uppercase;
@@ -336,7 +336,7 @@ div.csl-entry {
 }
 
 .nav-btn p {
-  font-family: 'Libre Baskerville';
+  font-family: 'Commissioner', sans-serif;
   font-size: 1.3em;
   letter-spacing: 1px;
   text-transform: uppercase;
@@ -375,7 +375,7 @@ div.csl-entry {
 /*-- sidebar --*/
 
 .sidebar nav[role=doc-toc]>h2, .sidebar nav[role=doc-toc]>.h2 {
-  font-family: 'Libre Baskerville';
+  font-family: 'Commissioner', sans-serif;
   font-size: .875rem;
   font-weight: 500;
   text-transform: uppercase;
@@ -398,7 +398,7 @@ div.csl-entry {
 }
 
 .sidebar nav[role=doc-toc]>ul li a {
-  font-family: 'Libre Baskerville';
+  font-family: 'Commissioner', sans-serif;
   font-weight: 500;
   line-height: 1.1rem;
   padding-bottom: 0.2rem;
@@ -412,7 +412,7 @@ div.csl-entry {
 }
 
 .toc-actions a {
-  font-family: 'Libre Baskerville';
+  font-family: 'Commissioner', sans-serif;
   font-weight: 500;
   color: black;
 }
@@ -426,7 +426,7 @@ div.csl-entry {
 }
 
 .column-margin figcaption, .margin-caption, div.aside, aside, .column-margin p {
-  font-family: 'Libre Baskerville';
+  font-family: 'Commissioner', sans-serif;
   font-weight: 400;
   color: black;
   font-size: .825rem;
@@ -452,7 +452,7 @@ div.csl-entry {
 }
 
 .pullquote p {
-  font-family: 'Libre Baskerville';
+  font-family: 'Commissioner', sans-serif;
   font-weight: 500;
   font-size: calc(1.345rem + 0.85vw);
   color: black;
@@ -491,7 +491,7 @@ h5,
 .h5
 h6,
 .h6 {
-  font-family: 'Libre Baskerville';
+  font-family: 'Libre Baskerville', serif;
   text-transform: none;
   letter-spacing: normal;
   font-weight: 500;
@@ -500,7 +500,7 @@ h6,
 }
 
 h1, .h1 {
-  font-family: 'Libre Baskerville';
+  font-family: 'Libre Baskerville', serif;
   font-weight: 500;
   color: black;
   text-transform: uppercase;
@@ -509,7 +509,7 @@ h1, .h1 {
 }
 
 h2, .h2 {
-  font-family: 'Libre Baskerville';
+  font-family: 'Libre Baskerville', serif;
   font-weight: 500;
   color: black;
   text-transform: none;
@@ -525,7 +525,7 @@ h2, .h2 {
 }
 
 body {
-  font-family: 'Libre Baskerville';
+  font-family: 'Commissioner', sans-serif;
   font-weight: 400;
   color: black;
   letter-spacing: normal;
@@ -587,7 +587,7 @@ div.quarto-post {
 }
 
 div.quarto-post .metadata {
-  font-family: 'Libre Baskerville';
+  font-family: 'Commissioner', sans-serif;
   font-weight: 300;
   text-transform: uppercase;
 }
@@ -595,7 +595,7 @@ div.quarto-post .metadata {
 div.quarto-post .listing-categories .listing-category {
   color: #094c72;
   border: solid 1px #094c72;
-  font-family: 'Libre Baskerville';
+  font-family: 'Commissioner', sans-serif;
   font-weight: 400;
   font-size: .75em;
 }
@@ -625,7 +625,7 @@ div.quarto-post .listing-description {
 }
 
 .nav-page a {
-  font-family: 'Libre Baskerville';
+  font-family: 'Commissioner', sans-serif;
   font-weight: 500;
   text-transform: uppercase;
   color: black;
@@ -640,12 +640,12 @@ div.quarto-post .listing-description {
 
 .quarto-grid-item {
   border: none;
-  background-color: #f0eeeb;
+  background-color: #ffffff;
 }
 
 .quarto-grid-item.borderless {
   border: none;
-  background-color: #f0eeeb;
+  background-color: #ffffff;
 }
 
 .quarto-grid-item div.post-contents {
@@ -671,7 +671,7 @@ div.quarto-post .listing-description {
 .quarto-grid-item .listing-categories .listing-category {
   color: #094c72;
   border: solid 1px #094c72 !important;
-  font-family: 'Libre Baskerville';
+  font-family: 'Commissioner', sans-serif;
   font-weight: 400;
   font-size: .75em;
 }
@@ -681,7 +681,7 @@ div.quarto-post .listing-description {
 }
 
 .quarto-grid-item .card-attribution {
-  font-family: 'Libre Baskerville';
+  font-family: 'Commissioner', sans-serif;
   font-weight: 300;
   color: black;
   flex-grow: 10;
@@ -836,7 +836,7 @@ div.quarto-post .listing-description {
 
 .pullout-text p {
   text-align: center;
-  font-family: 'Libre Baskerville';
+  font-family: 'Commissioner', sans-serif;
   font-weight: 500;
   color: white;
   margin-left: 1.5em;
@@ -865,7 +865,7 @@ div.quarto-post .listing-description {
 
 .button p {
   color: black;
-  font-family: 'Libre Baskerville';
+  font-family: 'Commissioner', sans-serif;
   font-size: 1.3em;
   text-transform: uppercase;
   margin-bottom: 0px;
@@ -891,7 +891,7 @@ div.quarto-post .listing-description {
 }
 
 .footer-text h3, .h3 {
-  font-family: 'Libre Baskerville';
+  font-family: 'Libre Baskerville', serif;
   color: white;
   font-size: .875rem;
   font-weight: 500;
@@ -934,7 +934,7 @@ div.quarto-post .listing-description {
 
 .nav-footer {
   color: white;
-  font-family: 'Libre Baskerville';
+  font-family: 'Commissioner', sans-serif;
   font-weight: 400;
   padding-left: 1.5em !important;
   padding-right: 1.5em !important;
@@ -966,11 +966,11 @@ body:not(.floating) .nav-footer {
 }
 
 .nav-footer-left {
-  font-family: 'Libre Baskerville';
+  font-family: 'Commissioner', sans-serif;
 }
 
 .nav-footer-right {
-  font-family: 'Libre Baskerville';
+  font-family: 'Commissioner', sans-serif;
 }
 
 
@@ -1048,3 +1048,26 @@ pre code:not(.sourceCode) {
   padding-left: 1.5rem;
   padding-right: 1.5rem;
 }
+/*-- pages carried over from the Astro site --*/
+.bwb-framed { border: 1px solid #094c72; box-shadow: 6px 6px 0 #094c72; width: 100%; height: auto; }
+.bwb-kicker { display: block; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: .85rem; color: #094c72; }
+.bwb-block { margin-bottom: 2.5rem; align-items: center; }
+@media (min-width: 992px) { .bwb-flip { order: 2; } }
+.bwb-placeholder { border: 1px dashed #777; border-radius: .5rem; padding: 1.5rem; }
+.bwb-socials { display: flex; flex-wrap: wrap; gap: 1rem; }
+.bwb-socials svg { width: 2rem; height: 2rem; }
+.bwb-card { display: flex; gap: 1.25rem; align-items: flex-start; background: white; border: 1px solid #094c72; border-radius: .5rem; box-shadow: 6px 6px 0 #094c72; padding: 1.5rem; }
+.bwb-card img.bwb-logo { width: 6rem; height: auto; }
+.bwb-card h3 { margin-top: 0; }
+.bwb-pill { border: 1px solid #094c72; border-radius: 999px; padding: .15rem .75rem; font-size: .8rem; }
+.bwb-workshop { display: grid; grid-template-columns: 1fr 11rem; gap: 2rem; align-items: center; padding: 1.5rem 0; border-top: 1px solid #bbb; }
+.bwb-workshop img.bwb-workshop-logo { width: 100%; height: 6rem; object-fit: contain; }
+@media (max-width: 640px) {
+  .bwb-workshop { grid-template-columns: 1fr; }
+  .bwb-workshop img.bwb-workshop-logo { width: 8rem; height: 3rem; }
+  .bwb-card { flex-direction: column; }
+}
+.bwb-cta { text-align: center; border-top: 1px solid #bbb; padding: 2rem 0; }
+.bwb-footer-logo { background: white; padding: .5rem; border-radius: .5rem; max-width: 11rem; }
+.nav-footer, .nav-footer a, .nav-footer p, .nav-footer .toc-actions a, .nav-footer .toc-actions .bi:before { color: #ffffff; }
+.nav-footer a:hover, .nav-footer .toc-actions a:hover { color: #ffffff; text-decoration: underline; }

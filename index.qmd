@@ -7,7 +7,7 @@ sidebar: false
 search: false
 repo-actions: false
 description: | 
-  TBD.
+  Val. Lucet, PhD student at Concordia University, studies the movement ecology of songbirds migrating through cities using miniaturized tracking tags and community science data.
 image: images/bwb.png
 listing:
   - id: latest-content
@@ -35,15 +35,13 @@ toc: false
 ::: {.bwb-hero-grid}
 
 ::: {.bwb-hero-text}
-<!-- Replace with brand.tagline -->
+# Birds are on the move. What is shaping their journeys?
 
-# Birds are on the move. What shapes their journeys?
-
-Welcome to **Birds With Backpacks**, a blog about the cool and intriguing research that looks into how birds move and behave
+Welcome to **Birds With Backpacks**, a blog about the research that looks into how birds move, where they go, how they behave, and ultimately, how to better protect them in a fast-changing world.
 :::
 
-::: {.bwb-bubble}
-![](images/main_mod.jpg){fig-alt="A Hermit Thrush wearing a tiny cellular tracking tag"}
+::: {.bwb-collage}
+![](images/telemetry-collage.jpg){.bwb-framed fig-alt="Collage of bird telemetry fieldwork: a Yellow Warbler held beside a tracking tag, a warbler with a tag on its back, a close-up of a tag and harness, researchers examining a warbler at a field table, a flycatcher's wing being measured, and a thrush wearing a tag"}
 :::
 
 :::
@@ -78,54 +76,9 @@ Recent field updates, tracking stories, and movement ecology notes.
 ![](images/avatar.jpg){fig-alt="Portrait of Val. Lucet"}
 
 ::: {.bwb-author-text}
-Thanks for stopping by Birds with Backpacks! I'm **Val**, a PhD student at [Concordia University](https://www.concordia.ca/){target="_blank" rel="noopener noreferrer"} in the [Pedersen Movement and Spatial Dynamics lab](https://www.pedersenfisherieslab.com){target="_blank" rel="noopener noreferrer"}, where I study the **movement ecology and behavior of songbirds migrating through urban areas**. Learn more about my research in the [about section](about/).
+Thanks for stopping by Birds with Backpacks! I'm **Val**, a PhD student at [Concordia University](https://www.concordia.ca/){target="_blank" rel="noopener noreferrer"} in the [Pedersen Movement and Spatial Dynamics lab](https://www.pedersenfisherieslab.com){target="_blank" rel="noopener noreferrer"}. I study the **movement ecology and behavior of songbirds migrating through urban areas** using [tiny high-tech backpacks](https://celltracktech.com){target="_blank" rel="noopener noreferrer"} and [community science data](https://ebird.org){target="_blank" rel="noopener noreferrer"}.
 :::
 
-:::
-:::
-:::
-
-::: {.footer-text}
-::: {.footer-container .bwb-background}
-::: {.footer-block}
-::: grid
-
-
-::: {.g-col-12 .g-col-md-2}
-### Partners
-[![](images/birdstrees.png){fig-align="left" width="70%"}](https://www.thebirdsthetrees.com)
-:::
-::: {.g-col-12 .g-col-md-2}
-### 
-<!-- [![](images/asa-footer-new.png){fig-align="left"}](https://www.amstat.org/) -->
-:::
-::: {.g-col-12 .g-col-md-2}
-<!-- ### With support from  -->
-<!-- [![](images/ati-footer-new.png){fig-align="left"}](https://www.turing.ac.uk/) -->
-:::
-::: {.g-col-12 .g-col-md-2}
-:::
-::: {.g-col-12 .g-col-md-2}
-
-:::
-::: {.g-col-12 .g-col-md-2}
-### About BwB
-[Our aims](about-bwb.qmd)\
-[Partners and funders](bwb-partners.qmd)\
-[Contact](contact.qmd)
-<!-- ### Contribute
-[Call for contributions](/contributor-docs/call-for-contributions.qmd)\
-[Contributor guidelines](/contributor-docs/contributor-guidelines.qmd)\
-[Style guide](/contributor-docs/style-guide.qmd) -->
-:::
-
-
-<!-- ::: {.g-col-12 .g-col-md-12}
-### Our partners
-logos to go here
-::: -->
-
-:::
 :::
 :::
 :::
